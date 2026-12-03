@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-02T21:35:46.951729+00:00",
+  "updated_at": "2026-12-03T08:07:43.270992+00:00",
   "stocks": {
     "000660": {
       "name": "SK하이닉스",
-      "price": 1291000,
-      "change": 21000,
-      "change_rate": 1.65,
+      "price": 1337000,
+      "change": 54000,
+      "change_rate": 4.21,
       "src": "yahoo"
     },
     "003230": {
       "name": "삼양식품",
-      "price": 1282000,
-      "change": -17000,
-      "change_rate": -1.31,
+      "price": 1261000,
+      "change": -19000,
+      "change_rate": -1.48,
       "src": "yahoo"
     },
     "010120": {
       "name": "LS ELECTRIC",
-      "price": 151700,
-      "change": 9100,
-      "change_rate": 6.38,
+      "price": 172000,
+      "change": 20600,
+      "change_rate": 13.61,
       "src": "yahoo"
     },
     "071050": {
       "name": "한국금융지주",
-      "price": 158200,
-      "change": -2700,
-      "change_rate": -1.68,
+      "price": 161300,
+      "change": 4700,
+      "change_rate": 3.0,
       "src": "yahoo"
     },
     "316140": {
       "name": "우리금융지주",
-      "price": 31500,
-      "change": 200,
-      "change_rate": 0.64,
+      "price": 31850,
+      "change": 450,
+      "change_rate": 1.43,
       "src": "yahoo"
     },
     "005930": {
       "name": "삼성전자",
-      "price": 195500,
-      "change": 1400,
-      "change_rate": 0.72,
+      "price": 201000,
+      "change": 6000,
+      "change_rate": 3.08,
       "src": "yahoo"
     },
     "360750": {
       "name": "TIGER 미국S&P500",
-      "price": 24270,
-      "change": 120,
-      "change_rate": 0.5,
+      "price": 24240,
+      "change": -10,
+      "change_rate": -0.04,
       "src": "yahoo"
     },
     "418660": {
       "name": "TIGER 미국나스닥100레버리지",
-      "price": 30495,
-      "change": 475,
-      "change_rate": 1.58,
+      "price": 30760,
+      "change": 310,
+      "change_rate": 1.02,
       "src": "yahoo"
     },
     "133690": {
       "name": "TIGER 미국나스닥100",
-      "price": 159990,
-      "change": 1375,
-      "change_rate": 0.87,
+      "price": 160615,
+      "change": 755,
+      "change_rate": 0.47,
       "src": "yahoo"
     },
     "003490": {
@@ -116,16 +116,16 @@
     },
     "086450": {
       "name": "동국제약",
-      "price": 27400,
-      "change": 1400,
-      "change_rate": 5.38,
+      "price": 27850,
+      "change": 100,
+      "change_rate": 0.36,
       "src": "yahoo"
     },
     "483650": {
       "name": "달바글로벌",
-      "price": 143200,
-      "change": 2400,
-      "change_rate": 1.7,
+      "price": 140700,
+      "change": -3700,
+      "change_rate": -2.56,
       "src": "yahoo"
     },
     "QQQ": {
@@ -143,15 +143,15 @@
   },
   "indices": {
     "KOSPI": {
-      "price": 5348.86,
-      "change": 38.19,
-      "change_rate": 0.72,
+      "price": 5518.27,
+      "change": 184.11,
+      "change_rate": 3.45,
       "src": "yahoo"
     },
     "KOSDAQ": {
-      "price": 732.2,
-      "change": -6.69,
-      "change_rate": -0.91,
+      "price": 756.13,
+      "change": 23.71,
+      "change_rate": 3.24,
       "src": "yahoo"
     },
     "SPX": {
@@ -177,26 +177,26 @@
     "FEAR_GREED": {
       "score": 32.4,
       "rating": "fear",
-      "previous_close": 35.0,
-      "previous_1_week": 20.9,
-      "timestamp": "2026-12-02T21:20:01+00:00"
+      "previous_close": 32.4,
+      "previous_1_week": 21.3,
+      "timestamp": "2026-12-03T01:00:00+00:00"
     },
     "NDX": {
-      "price": 27367.55,
-      "change": -152.92,
+      "price": 27367.56,
+      "change": -152.91,
       "change_rate": -0.56,
       "ath": 31224.47,
       "ath_date": "2026-10-06",
-      "last_close": 27367.55,
+      "last_close": 27367.56,
       "last_close_date": "2026-12-02",
       "drawdown": -12.35,
       "drawdown_close": -12.35
     },
     "USDKRW": {
-      "price": 1326.02,
-      "change": -1.28,
-      "change_rate": -0.1
+      "price": 1321.85,
+      "change": -3.75,
+      "change_rate": -0.28
     }
   },
-  "domestic_updated_at": "2026-12-02T21:35:43.034340+00:00"
+  "domestic_updated_at": "2026-12-03T08:07:40.165376+00:00"
 }
