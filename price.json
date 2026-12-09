@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:08:45.753895+00:00",
+  "updated_at": "2026-12-09T21:36:17.677693+00:00",
   "stocks": {
     "000660": {
       "name": "SK하이닉스",
@@ -79,39 +79,39 @@
       "src": "yahoo"
     },
     "GOOGL": {
-      "price": 284.55,
-      "change": 0.39,
-      "change_rate": 0.14,
+      "price": 282.54,
+      "change": -1.35,
+      "change_rate": -0.48,
       "currency": "USD"
     },
     "UBER": {
-      "price": 62.38,
-      "change": 0.08,
-      "change_rate": 0.13,
+      "price": 61.57,
+      "change": -0.66,
+      "change_rate": -1.07,
       "currency": "USD"
     },
     "MSFT": {
-      "price": 476.88,
-      "change": 5.43,
-      "change_rate": 1.15,
+      "price": 457.89,
+      "change": -12.46,
+      "change_rate": -2.65,
       "currency": "USD"
     },
     "BRK.B": {
-      "price": 577.37,
-      "change": 0.87,
-      "change_rate": 0.15,
+      "price": 571.49,
+      "change": -5.31,
+      "change_rate": -0.92,
       "currency": "USD"
     },
     "XOM": {
-      "price": 162.74,
-      "change": 0.0,
-      "change_rate": 0.0,
+      "price": 163.31,
+      "change": 0.57,
+      "change_rate": 0.35,
       "currency": "USD"
     },
     "DRAM": {
-      "price": 39.82,
-      "change": 0.38,
-      "change_rate": 0.96,
+      "price": 42.08,
+      "change": 2.55,
+      "change_rate": 6.46,
       "currency": "USD"
     },
     "086450": {
@@ -129,15 +129,15 @@
       "src": "yahoo"
     },
     "QQQ": {
-      "price": 649.73,
-      "change": 2.78,
-      "change_rate": 0.43,
+      "price": 653.69,
+      "change": 7.22,
+      "change_rate": 1.12,
       "currency": "USD"
     },
     "SCHD": {
-      "price": 35.57,
-      "change": 0.06,
-      "change_rate": 0.16,
+      "price": 35.18,
+      "change": -0.35,
+      "change_rate": -0.99,
       "currency": "USD"
     }
   },
@@ -155,48 +155,48 @@
       "src": "yahoo"
     },
     "SPX": {
-      "price": 7257.08,
-      "change": 34.51,
-      "change_rate": 0.48
+      "price": 7258.07,
+      "change": 1.29,
+      "change_rate": 0.02
     },
     "NASDAQ": {
-      "price": 24026.11,
-      "change": 199.38,
-      "change_rate": 0.84
+      "price": 24063.38,
+      "change": 43.89,
+      "change_rate": 0.18
     },
     "DJI": {
-      "price": 50738.8,
-      "change": 314.57,
-      "change_rate": 0.62
+      "price": 50735.17,
+      "change": -1.04,
+      "change_rate": -0.0
     },
     "VIX": {
-      "price": 22.82,
-      "change": 0.99,
-      "change_rate": 4.54
+      "price": 20.73,
+      "change": -1.1,
+      "change_rate": -5.04
     },
     "FEAR_GREED": {
-      "score": 30.6,
+      "score": 28.8,
       "rating": "fear",
       "previous_close": 30.7,
       "previous_1_week": 43.2,
-      "timestamp": "2026-12-09T10:50:46+00:00"
+      "timestamp": "2026-12-09T21:20:01+00:00"
     },
     "NDX": {
-      "price": 26691.38,
-      "change": 236.43,
-      "change_rate": 0.89,
+      "price": 26852.44,
+      "change": 158.69,
+      "change_rate": 0.59,
       "ath": 31224.47,
       "ath_date": "2026-10-06",
-      "last_close": 26691.38,
-      "last_close_date": "2026-12-08",
-      "drawdown": -14.52,
-      "drawdown_close": -14.52
+      "last_close": 26852.44,
+      "last_close_date": "2026-12-09",
+      "drawdown": -14.0,
+      "drawdown_close": -14.0
     },
     "USDKRW": {
-      "price": 1320.93,
-      "change": 2.87,
-      "change_rate": 0.22
+      "price": 1318.27,
+      "change": 0.21,
+      "change_rate": 0.02
     }
   },
-  "domestic_updated_at": "2026-12-09T11:08:40.912374+00:00"
+  "domestic_updated_at": "2026-12-09T21:36:12.647096+00:00"
 }
