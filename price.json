@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-16T17:30:54.712290+00:00",
+  "updated_at": "2026-12-17T05:42:16.250642+00:00",
   "stocks": {
     "000660": {
       "name": "SK하이닉스",
-      "price": 1176000,
-      "change": 25000,
-      "change_rate": 2.17,
+      "price": 1219500,
+      "change": 44500,
+      "change_rate": 3.79,
       "src": "yahoo"
     },
     "003230": {
       "name": "삼양식품",
-      "price": 1190000,
-      "change": -2000,
-      "change_rate": -0.17,
+      "price": 1171000,
+      "change": -17000,
+      "change_rate": -1.43,
       "src": "yahoo"
     },
     "010120": {
       "name": "LS ELECTRIC",
-      "price": 147200,
-      "change": 2100,
-      "change_rate": 1.45,
+      "price": 151300,
+      "change": 4300,
+      "change_rate": 2.93,
       "src": "yahoo"
     },
     "071050": {
       "name": "한국금융지주",
-      "price": 135400,
-      "change": -3300,
-      "change_rate": -2.38,
+      "price": 135600,
+      "change": 800,
+      "change_rate": 0.59,
       "src": "yahoo"
     },
     "316140": {
       "name": "우리금융지주",
-      "price": 28900,
-      "change": 750,
-      "change_rate": 2.66,
+      "price": 28850,
+      "change": -50,
+      "change_rate": -0.17,
       "src": "yahoo"
     },
     "005930": {
       "name": "삼성전자",
-      "price": 174000,
-      "change": 2900,
-      "change_rate": 1.69,
+      "price": 178100,
+      "change": 5000,
+      "change_rate": 2.89,
       "src": "yahoo"
     },
     "360750": {
       "name": "TIGER 미국S&P500",
-      "price": 23220,
-      "change": -225,
-      "change_rate": -0.96,
+      "price": 23470,
+      "change": 240,
+      "change_rate": 1.03,
       "src": "yahoo"
     },
     "418660": {
       "name": "TIGER 미국나스닥100레버리지",
-      "price": 28580,
-      "change": -10,
-      "change_rate": -0.03,
+      "price": 29705,
+      "change": 1125,
+      "change_rate": 3.94,
       "src": "yahoo"
     },
     "133690": {
       "name": "TIGER 미국나스닥100",
-      "price": 155285,
-      "change": -15,
-      "change_rate": -0.01,
+      "price": 158330,
+      "change": 2995,
+      "change_rate": 1.93,
       "src": "yahoo"
     },
     "003490": {
@@ -79,124 +79,124 @@
       "src": "yahoo"
     },
     "GOOGL": {
-      "price": 262.46,
-      "change": 1.46,
-      "change_rate": 0.56,
+      "price": 266.0,
+      "change": 5.0,
+      "change_rate": 1.92,
       "currency": "USD"
     },
     "UBER": {
-      "price": 57.16,
-      "change": -0.43,
-      "change_rate": -0.75,
+      "price": 58.3,
+      "change": 0.71,
+      "change_rate": 1.23,
       "currency": "USD"
     },
     "MSFT": {
-      "price": 423.31,
-      "change": 2.66,
-      "change_rate": 0.63,
+      "price": 422.29,
+      "change": 1.64,
+      "change_rate": 0.39,
       "currency": "USD"
     },
     "BRK.B": {
-      "price": 558.23,
-      "change": 4.23,
-      "change_rate": 0.76,
+      "price": 558.17,
+      "change": 4.17,
+      "change_rate": 0.75,
       "currency": "USD"
     },
     "XOM": {
-      "price": 146.52,
-      "change": -0.18,
-      "change_rate": -0.12,
+      "price": 146.9,
+      "change": 0.2,
+      "change_rate": 0.14,
       "currency": "USD"
     },
     "DRAM": {
-      "price": 40.15,
-      "change": 2.02,
-      "change_rate": 5.31,
+      "price": 41.4,
+      "change": 3.28,
+      "change_rate": 8.6,
       "currency": "USD"
     },
     "086450": {
       "name": "동국제약",
       "price": 27200,
-      "change": -1150,
-      "change_rate": -4.06,
+      "change": 100,
+      "change_rate": 0.37,
       "src": "yahoo"
     },
     "483650": {
       "name": "달바글로벌",
       "price": 141500,
-      "change": -5300,
-      "change_rate": -3.61,
+      "change": -300,
+      "change_rate": -0.21,
       "src": "yahoo"
     },
     "QQQ": {
-      "price": 632.15,
-      "change": 6.98,
-      "change_rate": 1.12,
+      "price": 638.94,
+      "change": 13.77,
+      "change_rate": 2.2,
       "currency": "USD"
     },
     "SCHD": {
-      "price": 33.13,
-      "change": 0.12,
-      "change_rate": 0.38,
+      "price": 33.17,
+      "change": 0.16,
+      "change_rate": 0.48,
       "currency": "USD"
     }
   },
   "indices": {
     "KOSPI": {
-      "price": 5039.69,
-      "change": 50.91,
-      "change_rate": 1.02,
+      "price": 5127.1,
+      "change": 101.16,
+      "change_rate": 2.01,
       "src": "yahoo"
     },
     "KOSDAQ": {
-      "price": 732.52,
-      "change": -5.52,
-      "change_rate": -0.75,
+      "price": 738.62,
+      "change": 8.95,
+      "change_rate": 1.23,
       "src": "yahoo"
     },
     "SPX": {
-      "price": 6929.65,
-      "change": 35.89,
-      "change_rate": 0.52
+      "price": 6974.08,
+      "change": 80.32,
+      "change_rate": 1.17
     },
     "NASDAQ": {
-      "price": 23221.67,
-      "change": 112.79,
-      "change_rate": 0.49
+      "price": 23448.5,
+      "change": 339.61,
+      "change_rate": 1.47
     },
     "DJI": {
-      "price": 47825.72,
-      "change": 106.83,
-      "change_rate": 0.22
+      "price": 47916.42,
+      "change": 197.53,
+      "change_rate": 0.41
     },
     "VIX": {
-      "price": 24.36,
-      "change": -1.02,
-      "change_rate": -4.02
+      "price": 23.77,
+      "change": -1.61,
+      "change_rate": -6.34
     },
     "FEAR_GREED": {
-      "score": 21.9,
+      "score": 22.6,
       "rating": "extreme fear",
       "previous_close": 22.1,
       "previous_1_week": 27.9,
-      "timestamp": "2026-12-16T17:26:31+00:00"
+      "timestamp": "2026-12-16T23:59:53+00:00"
     },
     "NDX": {
-      "price": 25967.46,
-      "change": 239.26,
-      "change_rate": 0.93,
+      "price": 26252.68,
+      "change": 524.47,
+      "change_rate": 2.04,
       "ath": 31224.47,
       "ath_date": "2026-10-06",
-      "last_close": 25967.46,
+      "last_close": 26252.68,
       "last_close_date": "2026-12-16",
-      "drawdown": -16.84,
-      "drawdown_close": -16.84
+      "drawdown": -15.92,
+      "drawdown_close": -15.92
     },
     "USDKRW": {
-      "price": 1356.5,
-      "change": 15.21,
-      "change_rate": 1.13
+      "price": 1347.98,
+      "change": -6.14,
+      "change_rate": -0.45
     }
   },
-  "domestic_updated_at": "2026-12-16T17:30:48.153301+00:00"
+  "domestic_updated_at": "2026-12-17T05:42:12.426677+00:00"
 }
