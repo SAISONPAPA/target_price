@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:37:01.648195+00:00",
+  "updated_at": "2026-12-23T14:14:44.921854+00:00",
   "stocks": {
     "000660": {
       "name": "SK하이닉스",
@@ -170,16 +170,16 @@
       "change_rate": -0.04
     },
     "VIX": {
-      "price": 17.18,
-      "change": -0.18,
-      "change_rate": -1.04
+      "price": 17.29,
+      "change": -0.07,
+      "change_rate": -0.4
     },
     "FEAR_GREED": {
-      "score": 49.9,
+      "score": 48.9,
       "rating": "neutral",
       "previous_close": 44.1,
       "previous_1_week": 28.2,
-      "timestamp": "2026-12-23T13:20:16+00:00"
+      "timestamp": "2026-12-23T13:55:19+00:00"
     },
     "NDX": {
       "price": 27528.26,
@@ -193,10 +193,10 @@
       "drawdown_close": -10.65
     },
     "USDKRW": {
-      "price": 1338.68,
-      "change": 1.71,
-      "change_rate": 0.13
+      "price": 1339.26,
+      "change": 2.29,
+      "change_rate": 0.17
     }
   },
-  "domestic_updated_at": "2026-12-23T13:36:56.406011+00:00"
+  "domestic_updated_at": "2026-12-23T14:14:40.800721+00:00"
 }
