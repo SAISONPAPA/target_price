@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:50:07.067771+00:00",
+  "updated_at": "2026-12-25T13:35:27.677530+00:00",
   "stocks": {
     "000660": {
       "name": "SK하이닉스",
@@ -193,10 +193,10 @@
       "drawdown_close": -10.32
     },
     "USDKRW": {
-      "price": 1333.19,
-      "change": 0.21,
-      "change_rate": 0.02
+      "price": 1342.14,
+      "change": 9.16,
+      "change_rate": 0.69
     }
   },
-  "domestic_updated_at": "2026-12-25T05:50:03.725769+00:00"
+  "domestic_updated_at": "2026-12-25T13:35:21.240879+00:00"
 }
